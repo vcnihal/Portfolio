@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio | B.Tech Student</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin:0;
+            line-height:1.6;
+        }
+
+        header {
+            background-color:black;
+            color:white;
+            padding:40px;
+            text-align:center;
+        }
+
+        nav {
+            background-color:#333;
+            color:white;
+            padding:10px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a {
+            color:white;
+            margin:0 20px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .main-container{
+            width:80%;
+            margin:20px auto;
+            background-color:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid wite;
+            display:block;
+	    margin-left:auto;
+	    margin-right:auto;
+            object-fit: cover;
+            margin-bottom: 15px;
+         }
+
+        h2 {
+            color:#003366;
+            border-bottom:2px solid #003366;
+            padding-bottom:10px;
+        }
+
+        a:hover{
+                color:red;
+        }
+
+        .project-item {
+            background-color:#e9ecef;
+            padding:15px;
+            border-radius:5px;
+            margin-bottom:15px;
+            border-left:6px solid #003366;
+        }
+
+        .skill-item {
+            background-color:#e9ecef;
+            padding:15px;
+            border-radius:5px;
+            margin-bottom:15px;
+            border-left:6px solid #006000;
+        }
+
+        .skills-container {
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+
+        .skill-tag {
+            background-color:#007bff;
+            color: white;
+            padding:5px 15px;
+            border-radius:20px;
+            font-size:14px;
+        }
+      
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portfolio: NIHAL V C</h1>
+        <p>Currently in 1st Year (2nd Semester) at Vimal Jyothi Engineering College,Chemperi</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#projects">Projects</a>
+        <a href="#skillset">Skillset</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="main-container">
+
+        <section id="about">
+            <img src="https://lh3.googleusercontent.com/a/ACg8ocLyO3L4dDx9y-kZn9rRB7wXG2fx054Ls4kc6RmSS8UcDvJpTVU=s396-c-no" alt="My Profile Picture" class="profile-img">
+            <h2>Personal Profile</h2>
+            <p>My name is <strong>NIHAL V C</strong>. I am a B.Tech sudtent in AI and Data Science. My goal is to understand how data can be used to solve real-world problems. I enjoy working with Linux systems and building websites from scratch using HTML and CSS.</p>
+        </section>
+
+        <section id="academics">
+            <h2>Academics</h2>
+            <p>In my current semester, I am studying several core engineering subjects:</p>
+            <div class="skills-container">
+                <span class="skill-tag">Discrete Mathematics</span>
+                <span class="skill-tag">Foundations of computing</span>
+                <span class="skill-tag">C programming</span>              
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Technical Projects</h2>
+            
+            <div class="project-item">
+                <h3>WorklinkSolution (Wix)</h3>
+                <p>Built a website to connect people with local workers for tasks like cleaning and gardening. I am learning to use CMS and basic database collections.</p>
+            </div>
+
+            <div class="project-item">
+                <h3>Chlorophyll content in leaves</h3>
+                <p>A lab project to find out the chlorophyll content in leaves using UV-Vis spectrophotometer.</p>
+            </div>
+        </section>      
+
+        <section id="skillset">
+                <h2>Skillset</h2>
+                <div class="skill-item">
+		<ol>
+           	<li><h3>Python programming (entry level)</h3></li>
+		<li><h3>C programming (intermediate level)</h3></li>
+                <li><h3>Coding bots in discord (entry level)</h3></li>
+		<li><h3>Proficiency in English</h3></li>
+		</ol>
+   
+            </div>
+
+        <section id="contact">
+            <h2>Contact Details</h2>
+            <p><strong>Location:</strong> Haritham,Kolantha,Malappattam PO,Kannur,Kerala,India</p>
+            <p><strong>Email:</strong> vcnihal1@gmail.com</p>
+	    <p><strong>Github:</strong><a href="https://github.com/vcnihal">Profile</a></p>
+ 	    <p><strong>Leetcode:</strong><a href="https://leetcode.com/u/Nihal_V_C/">Profile</a></p>
+            <p><strong>Aspiration:</strong> Preparing for GATE (Data Science & AI)</p>
+        </section>
+
+    </div>
+
+</body>
+</html>
